@@ -19,6 +19,9 @@ target/
 *.iml
 *.ipr
 
+# Ignore AWS config
+backend/src/main/java/com/cloudmap/cloudmap/config/AwsConfig.java
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
